@@ -1,0 +1,1 @@
+[ともすた](https://google.com)
